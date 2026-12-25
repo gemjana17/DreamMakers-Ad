@@ -66,6 +66,10 @@ input{width:100%;font:inherit;padding:13px 14px;border-radius:12px;border:2px so
 dialog .install{display:block;width:100%;margin:14px 0 0;animation:none}
 .x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:1.6rem;color:#44507f;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.track,.install,.ad{animation:none}.marq{overflow-x:auto}}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;background:#128c7e;color:#fff;font:700 .95rem Figtree,system-ui,sans-serif;text-decoration:none;padding:10px 18px 10px 12px;border-radius:40px;animation:wapulse 2.2s ease-out infinite}
+.wa svg{width:32px;height:32px;flex:none}
+@keyframes wapulse{0%{box-shadow:0 8px 24px #0007,0 0 0 0 rgba(37,211,102,.7)}100%{box-shadow:0 8px 24px #0007,0 0 0 18px rgba(37,211,102,0)}}
+@media (prefers-reduced-motion:reduce){.wa{animation:none;box-shadow:0 8px 24px #0007}}
 </style>
 </head>
 <body>
@@ -112,6 +116,7 @@ dialog .install{display:block;width:100%;margin:14px 0 0;animation:none}
 
 <footer>© Dream Makers · +91 93845 63601 · +91 6379496422 · dreammaker.ram@gmail.com</footer>
 
+<a class="wa" href="https://wa.me/919384563601?text=Hi%20Dream%20Makers%2C%20I%27d%20like%20to%20know%20more%20about%20your%20courses." aria-label="Chat with Dream Makers on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#128c7e" transform="translate(5.5 5.5) scale(.55)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Chat on WhatsApp</a>
 <dialog id="dlg" aria-labelledby="dt">
 <button class="x" id="close" aria-label="Close">×</button>
 <h3 id="dt">Book a free demo</h3>
